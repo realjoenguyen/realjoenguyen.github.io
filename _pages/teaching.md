@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: teaching assistant
 description:
-nav: true
+nav: false
 nav_order: 6
 ---
 
